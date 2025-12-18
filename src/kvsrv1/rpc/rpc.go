@@ -14,6 +14,9 @@ const (
 	// For future kvraft lab
 	ErrWrongLeader = "ErrWrongLeader"
 	ErrWrongGroup  = "ErrWrongGroup"
+
+	// for retry
+	ErrPutFailed = "ErrPutFailed"
 )
 
 type Tversion uint64
