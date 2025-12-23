@@ -114,6 +114,7 @@ func AnnotateContinuousEnd(tag string) {
 // Used by users.
 
 func Annotate(tag, desp, details string) {
+	fmt.Printf("Annotate: %s %s %s\n", tag, desp, details)
 	annotation.annotatePointColor(tag, desp, details, COLOR_USER)
 }
 
